@@ -1,0 +1,17 @@
+{
+ "name": "cbc_handeye",
+ "group": "CAL_C",
+ "stage": "S-run",
+ "verdict": "pass",
+ "reason": "below the nominal mounting guess in translation and rotation",
+ "metric": "hand-eye translation error mm (lower is better)",
+ "value": 0.3647,
+ "chance": 20.0,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.027,
+ "gpu": "-1",
+ "seed": 777,
+ "date": "2026-12-26 07:02",
+ "notes": "Tsai & Lenz 1989 hand-eye calibration, OpenCV calibrateHandEye(CALIB_HAND_EYE_TSAI); rendered images and simulated robot poses; opencv 4.14.0, 20 set-ups, rotation error 0.023 deg, worst 0.65 mm, 0 of 300 boards missed; same data with Park 0.37 mm, Daniilidis 0.34 mm; 97 s CPU; seed 777"
+}
